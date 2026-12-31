@@ -23,7 +23,7 @@ class AppSpacing {
 class AppRadius {
   AppRadius._();
 
-  static const double card = 20;
+  static const double card = 10;
   static const double tile = 12;
   static const double pill = 30;
 }
@@ -51,6 +51,21 @@ class AppTextStyles {
   // A function, because the color changes with the priority.
   static TextStyle priorityChip(Color color) =>
       TextStyle(color: color, fontSize: 12);
+
+  // Splash screen
+  static const TextStyle splashTitle = TextStyle(
+    color: Color(0xFF7B42D1),
+    fontSize: 30,
+    fontWeight: FontWeight.bold,
+    letterSpacing: 0.8,
+  );
+
+  static const TextStyle splashSubtitle = TextStyle(
+    color: AppColors.onGradientMuted,
+    fontSize: 15,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 0.2,
+  );
 }
 
 /// Reusable boxes: gradients, borders, input fields.
@@ -91,4 +106,25 @@ class AppDecorations {
     focusedBorder: border(AppColors.searchBorderFocused, width: 2),
   );
 }
+
+  // Splash screen
+  static const BoxDecoration splashBackground = BoxDecoration(
+    gradient: LinearGradient(
+      colors: [Colors.white, Color.fromARGB(255, 229, 197, 250)],
+      begin: Alignment.topCenter,
+      end: Alignment.bottomCenter,
+    ),
+  );
+
+  static final BoxDecoration splashBadge = BoxDecoration(
+    color: const Color.fromARGB(255, 43, 0, 99),
+    borderRadius: BorderRadius.circular(44),
+    boxShadow: const [
+      BoxShadow(
+        color: Color.fromARGB(255, 30, 5, 72),
+        blurRadius: 32,
+        offset: Offset(0, 14),
+      ),
+    ],
+  );
 }

@@ -36,4 +36,19 @@ class AppColors {
 
   // Greeting icon color
   static const Color wave = Colors.amber;
+
+  // Splash screen
+  static const Color splashGlow = Color(0x18FFFFFF);
+  static const Color splashShadow = Color(0x401E0548);
+
+  // Calendar week strip
+  static const Color calendarSurface = Color(0xFFFCFBF7);
+  static const Color calendarCard = Colors.white;
+  static const Color calendarCardShadow = Color(0x1A000000);
+  static const Color calendarHeader = Color(0xFF7B42D1);
+  static const Color calendarHeaderText = Color.fromARGB(255, 255, 255, 255);
+  static const Color calendarDayText = Color.fromARGB(255, 30, 16, 42);
+  static const Color calendarWeekdayMuted = Color(0xFF707572);
+  static const Color calendarDot = Color(0xFFC9C9C4);
+  static const Color calendarDotSelected = Color(0xFFE06346);
 }

@@ -1,17 +1,36 @@
-# my_first_app
+# Flutter Todo App
 
-A new Flutter project.
+A simple and intuitive Todo application built with **Flutter and Dart** as a hands-on learning project to explore mobile app development.
+
+## Features
+- Add new tasks
+- View and manage tasks
+- Mark tasks as completed
+- Delete tasks
+
+## Technologies Used
+- Flutter
+- Dart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Clone the repository:
+   ```bash
+   git clone [repository-url]
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd flutter-todo-app
+   ```
+3. Install dependencies:
+   ```bash
+   flutter pub get
+   ```
+4. Run the application:
+   ```bash
+   flutter run
+   ```
 
-A few resources to get you started if this is your first Flutter project:
+## Purpose
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This project was developed to practise Flutter and Dart fundamentals while gaining hands-on experience in building user-friendly mobile applications.
